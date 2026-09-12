@@ -2,7 +2,7 @@
 
 A personalized curriculum planner featuring a FastAPI backend, a Retrieval-Augmented Generation (RAG) roadmap chat assistant, and a modern Vite + React frontend dashboard.
 
-Built for the Get Set Skilled AI Engineering Intern assignment.
+
 
 ## 🚀 Quick Access Links
 
@@ -138,6 +138,4 @@ multi-turn conversation, which is the core deliverable of the assignment.
 - **Unknown `roadmap_id`** on `/project`, `/chat`, or `/interview-questions` → `404`.
 - **Anything unexpected** → caught by a top-level handler and logged, returning a generic `500` instead of leaking a stack trace to the client.
 
-## Approximate time spent
-1 hour building 
-4 hours debugging
+
